@@ -1,0 +1,8 @@
+#!/bin/bash
+# Qwen3-TTS VoiceDesign on this Mac (Apple GPU). Usage: ~/.venvs/qwen-tts/qwen-say job.json
+# job.json: {"language":"French","out_dir":"/abs/out","device":"mps",
+#            "items":[{"name":"line-01","text":"...","instruct":"voice description + emotion"}]}
+# One wav per item (24 kHz mono). Example: ~/.venvs/qwen-tts/example-job.json
+D="$(cd "$(dirname "$0")" && pwd)"
+export HF_HOME="$D/hf" PYTORCH_ENABLE_MPS_FALLBACK=1
+exec "$D/venv/bin/python" "$D/gen.py" "$@" 2> >(grep -v -iE 'sox|path variables|sourceforge|flash-attn|^\*+$|^\s*$' >&2)

@@ -1,0 +1,8 @@
+# generated per story
+studio/*-fr/
+studio/*-en/
+studio/*.log
+studio/fixes.*
+__pycache__/
+.DS_Store
+qwen-tts/.run.lock

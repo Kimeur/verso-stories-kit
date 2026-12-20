@@ -1,0 +1,12 @@
+{
+ "Malik": {
+  "lang": "fr",
+  "who": "homme, la trentaine, chaleureux",
+  "design": "Voix d'homme français de France, la trentaine, timbre chaleureux et clair, narrateur de vidéo courte, diction nette."
+ },
+ "Jack": {
+  "lang": "en",
+  "who": "man, thirties, warm American narrator",
+  "design": "American man in his thirties, warm clear midrange voice, short-video narrator, crisp diction."
+ }
+}
